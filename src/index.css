@@ -1,0 +1,93 @@
+:root {
+  /* HSL Color Palette - Premium Dark Theme */
+  --hue-primary: 260;  /* Deep Purple/Indigo */
+  --hue-accent: 190;   /* Cyan/Teal */
+  --hue-success: 150;
+  --hue-warning: 35;
+  --hue-danger: 350;
+
+  /* Backgrounds */
+  --color-bg-deep: hsl(var(--hue-primary), 30%, 8%);
+  --color-bg-surface: hsl(var(--hue-primary), 25%, 12%);
+  --color-bg-surface-2: hsl(var(--hue-primary), 25%, 16%);
+  --color-bg-glass: hsla(var(--hue-primary), 30%, 15%, 0.6);
+
+  /* Text */
+  --color-text-main: hsl(var(--hue-primary), 10%, 95%);
+  --color-text-muted: hsl(var(--hue-primary), 10%, 70%);
+
+  /* Accents */
+  --color-accent-primary: hsl(var(--hue-primary), 90%, 65%);
+  --color-accent-secondary: hsl(var(--hue-accent), 90%, 60%);
+  --color-accent-glow: hsla(var(--hue-accent), 100%, 70%, 0.4);
+
+  /* Spacing & Layout */
+  --spacing-xs: 0.25rem;
+  --spacing-sm: 0.5rem;
+  --spacing-md: 1rem;
+  --spacing-lg: 1.5rem;
+  --spacing-xl: 2rem;
+  
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-pill: 9999px;
+
+  /* Fonts */
+  --font-main: 'Outfit', 'Inter', system-ui, sans-serif;
+  --font-mono: 'Fira Code', 'JetBrains Mono', monospace;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-main);
+  background-color: var(--color-bg-deep);
+  color: var(--color-text-main);
+  min-height: 100vh;
+  overflow: hidden; /* App-like feel */
+  -webkit-font-smoothing: antialiased;
+}
+
+code, pre {
+  font-family: var(--font-mono);
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.4s ease-out forwards;
+}
+
+/* Utility - Glassmorphism */
+.glass-panel {
+  background: var(--color-bg-glass);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid hsla(var(--hue-accent), 50%, 50%, 0.1);
+  box-shadow: 0 8px 32px hsla(0, 0%, 0%, 0.2);
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-bg-surface-2);
+  border-radius: var(--radius-pill);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: hsla(var(--hue-primary), 20%, 40%, 0.8);
+}

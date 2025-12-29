@@ -1,0 +1,32 @@
+[
+  {
+    "id": "debug_1",
+    "category": "Debugging",
+    "content": "When debugging, always check for off-by-one errors in loops. A common mistake is using <= instead of < when iterating over arrays 0-indexed.",
+    "keywords": ["loop", "off-by-one", "array", "iteration", "error", "bounds"]
+  },
+  {
+    "id": "debug_2",
+    "category": "Debugging",
+    "content": "Console.log is your friend, but using the debugger statement or browser dev tools breakpoints is more powerful for inspecting state at a specific point in time.",
+    "keywords": ["console", "log", "debugger", "breakpoint", "inspect", "state"]
+  },
+  {
+    "id": "react_1",
+    "category": "React Best Practices",
+    "content": "Never mutate state directly in React. Always use the setter function provided by useState (e.g., setCount(c => c + 1)) to ensure re-renders happen correctly.",
+    "keywords": ["react", "state", "mutate", "useState", "setter", "re-render"]
+  },
+  {
+    "id": "js_1",
+    "category": "JavaScript",
+    "content": "Use '===' instead of '==' to avoid unexpected type coercion results. '===' checks both value and type.",
+    "keywords": ["javascript", "equality", "type", "coercion", "check"]
+  },
+  {
+    "id": "js_2",
+    "category": "JavaScript",
+    "content": "Async/Await makes asynchronous code look synchronous and easier to read compared to .then() chains. Remember to handle errors with try/catch blocks.",
+    "keywords": ["async", "await", "promise", "synchronous", "error", "try", "catch"]
+  }
+]
